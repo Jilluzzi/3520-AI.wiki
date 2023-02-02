@@ -1,10 +1,10 @@
 
 Command | Flags/Params | Author | Descrription/Notes
 -- | -- | -- | --
-cat | file | Jordyn Illuzzi | Concatenates a file(s) and displays results
+cat ()| file | Jordyn Illuzzi | Concatenates a file(s) and displays results
   | file1 file2 file N
   | -n
-cd | directory
+cd | directory | Dylan Gallagher | 
   | <no input>
   | ~
   | ..
