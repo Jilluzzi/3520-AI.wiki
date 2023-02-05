@@ -1,7 +1,7 @@
 
 Command | Flags/Params | Author | Description/Notes
 -- | -- | -- | --
-cat (https://github.com/Jilluzzi/3520-AI/wiki/_new?wiki%5Bname%5D=_Footer)| file | Jordyn Illuzzi | Concatenates a file(s) and displays results
+cat | file | Jordyn Illuzzi | Concatenates a file(s) and displays results
   | file1 file2 file N
   | -n
 cd | directory | Dylan Gallagher | cd stands for change directory and can be used to move from one directory to another
