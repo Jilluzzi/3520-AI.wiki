@@ -1,7 +1,7 @@
 
 Command | Flags/Params | Author | Description/Notes
 -- | -- | -- | --
-cat | file | Jordyn Illuzzi | Concatenates a file(s) and displays results
+[cat](https://github.com/Jilluzzi/3520-AI/wiki/*nix-terminal-commands#cat) | file | Jordyn Illuzzi | Concatenates a file(s) and displays results
   | file1 file2 file N
   | -n
 cd | directory | Dylan Gallagher | cd stands for change directory and can be used to move from one directory to another
