@@ -41,3 +41,5 @@ touch | file | Dylan Gallagher | Allows you to modify the time stamps for access
 ! |  | Jordyn Illuzzi | 
 who |  | Dylan Gallagher | This prints information about the user who are logged in
 
+### Cat
+
